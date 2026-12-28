@@ -1,0 +1,15 @@
+{
+  "dataset": "mnist",
+  "openml_id": 554,
+  "n_samples_used": 12000,
+  "n_features": 784,
+  "image_shape": [
+    28,
+    28
+  ],
+  "n_classes": 10,
+  "train_count": 8399,
+  "validation_count": 1801,
+  "test_count": 1800,
+  "sampling_note": "MNIST stratified subset"
+}

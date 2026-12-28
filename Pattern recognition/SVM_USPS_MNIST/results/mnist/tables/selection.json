@@ -1,0 +1,15 @@
+{
+  "criterion": "validation OA, then AA, then smaller C",
+  "overall_validation_winner": {
+    "kernel": "poly",
+    "C": 1.0,
+    "gamma": "auto",
+    "degree": 3,
+    "OA": 0.9528039977790117,
+    "AA": 0.9519888839311281,
+    "Kappa": 0.9475423531633073,
+    "Macro_Precision": 0.9522381174713545,
+    "Macro_F1": 0.9519327425903439
+  },
+  "note": "Test set is evaluated once per kernel after tuning on validation data."
+}

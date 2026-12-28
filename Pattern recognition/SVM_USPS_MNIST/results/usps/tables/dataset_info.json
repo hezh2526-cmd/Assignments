@@ -1,0 +1,15 @@
+{
+  "dataset": "usps",
+  "openml_id": 41082,
+  "n_samples_used": 9298,
+  "n_features": 256,
+  "image_shape": [
+    16,
+    16
+  ],
+  "n_classes": 10,
+  "train_count": 6508,
+  "validation_count": 1395,
+  "test_count": 1395,
+  "sampling_note": "full downloaded dataset"
+}

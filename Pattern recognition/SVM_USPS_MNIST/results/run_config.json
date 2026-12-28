@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "seed": 42,
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "mnist_max_samples": 12000,
+    "pca_components": 100,
+    "c_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "gamma_values": [
+      "scale",
+      "auto"
+    ],
+    "poly_degree": 3,
+    "learning_fractions": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "datasets": [
+    "usps",
+    "mnist"
+  ],
+  "learning_curve": false,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5"
+}
