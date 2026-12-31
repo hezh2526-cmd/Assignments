@@ -1,0 +1,29 @@
+{
+  "name": "mnist",
+  "source": "torchvision MNIST download",
+  "class_names": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "n_classes": 10,
+  "input_size": [
+    1,
+    28,
+    28
+  ],
+  "original_image_sizes": {
+    "28x28": 70000
+  },
+  "original_train_count": 60000,
+  "train_count": 54000,
+  "validation_count": 6000,
+  "test_count": 10000
+}
