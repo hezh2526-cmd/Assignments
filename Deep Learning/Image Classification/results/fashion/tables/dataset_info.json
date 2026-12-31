@@ -1,0 +1,29 @@
+{
+  "name": "fashion",
+  "source": "torchvision FashionMNIST download",
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "n_classes": 10,
+  "input_size": [
+    1,
+    28,
+    28
+  ],
+  "original_image_sizes": {
+    "28x28": 70000
+  },
+  "original_train_count": 60000,
+  "train_count": 54000,
+  "validation_count": 6000,
+  "test_count": 10000
+}

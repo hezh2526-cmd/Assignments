@@ -1,0 +1,20 @@
+{
+  "datasets": [
+    "fashion"
+  ],
+  "epochs": 20,
+  "patience": 5,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "val_fraction": 0.1,
+  "seed": 42,
+  "workers": 0,
+  "device": "cpu",
+  "skip_ablations": false,
+  "python": "3.13.5",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "machine": "Windows-11-10.0.26300-SP0"
+}
